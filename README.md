@@ -1,3 +1,13 @@
+<img width="2557" height="1237" alt="Screen1" src="https://github.com/user-attachments/assets/053160b2-98f6-4fe9-8e80-35aa38483855" />
+
+
+https://github.com/user-attachments/assets/917fa573-9fce-4dc8-b4d9-7a2f0877c4d0
+
+
+
+https://github.com/user-attachments/assets/bfba3bcd-069f-430d-9642-1a206dd44fc6
+
+<img width="2557" height="1247" alt="Screen2" src="https://github.com/user-attachments/assets/362a788a-021d-48b5-ad7a-b1718210e136" />
 # DigitShift Screen Saver
 
 Windows screen saver with large 1980s-style seven-segment digits. It shows hours and minutes; the colon blinks once per second. The background is pure black. Choose a digit color and either the built-in segment style or a Windows font. Seconds are optional: when enabled, both colons remain lit.
